@@ -23,6 +23,9 @@ Torus
 * radius1, radius2, angle = 2*PI
 * radius1, radius2, angle = 2*PI, latitude1, latitude2
 
+Polyhedron
+* points, faces
+
 # Sweeps
 Prism
 * profile, axis(name), height ✅
@@ -45,3 +48,26 @@ union ✅
 intersection ✅
 
 difference ✅
+
+# Transformations
+Rotation
+* axis(name), angle✅
+* axis, angle
+* quaternion
+
+Translation
+* x, y, z ✅
+
+Scale
+* factor ✅
+* x, y, z
+
+Mirror
+* origin=[0,0,0], normal=[1,0,0]
+
+# Import
+STL
+* contents
+
+Step
+* contents
