@@ -36,7 +36,12 @@ Helix
 * profile, axis(name), pitch, height ✅
 * profile, vector, pitch
 
+Pipe
+* profile, path
+
 # Operations
 union ✅
+
 intersection ✅
+
 difference ✅
