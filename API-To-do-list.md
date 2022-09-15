@@ -63,7 +63,13 @@ Mirror
 
 # Import
 STL
-* contents
+* data ✅
 
-Step
-* contents
+STEP
+* data ✅
+
+BREP
+* data ✅
+
+OBJ
+* data ✅
