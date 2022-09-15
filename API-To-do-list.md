@@ -1,30 +1,30 @@
 # Primitives
 Box
-* x, y, z, center ✅
+* x, y, z, center ✓
 
 Wedge
-* x, y, z, ltx ✅
-* x, y, z, xmin = 0, xmax= x, zmin = 0, zmax = z ✅
+* x, y, z, ltx ✓
+* x, y, z, xmin = 0, xmax= x, zmin = 0, zmax = z ✓
 
 Cylinder
-* radius, height, angle = 2*PI ✅
+* radius, height, angle = 2*PI ✓
 
 Cone
-* radius1, radius2, height, angle = 2*PI ✅
+* radius1, radius2, height, angle = 2*PI ✓
 
 Sphere
-* radius, angle = 2*PI ✅
-* radius, angle = 2*PI, latitude1, latitude2 ✅
+* radius, angle = 2*PI ✓
+* radius, angle = 2*PI, latitude1, latitude2 ✓
 
 Torus
-* radius1, radius2, angle = 2*PI ✅
+* radius1, radius2, angle = 2*PI ✓
 
 Polyhedron
-* points, faces ✅
+* points, faces ✓
 
 # Sweeps
 Prism
-* profile, axis(name), height ✅
+* profile, axis(name), height ✓
 * profile, vector
 
 Revolution
@@ -32,44 +32,47 @@ Revolution
 * profile, axis, angle = 2*PI
 
 Helix
-* profile, axis(name), pitch, height ✅
+* profile, axis(name), pitch, height ✓
 * profile, vector, pitch
 
 Pipe
 * profile, path
 
 # Operations
-union ✅
+union ✓
 
-intersection ✅
+intersection ✓
 
-difference ✅
+difference ✓
 
 # Transformations
 Rotation
-* axis(name), angle✅
+* axis(name), angle ✓
 * axis, angle
 * quaternion
 
 Translation
-* x, y, z ✅
+* x, y, z ✓
 
 Scale
-* factor ✅
+* factor ✓
 * x, y, z
+
+Affine
+* matrix
 
 Mirror
 * origin=[0,0,0], normal=[1,0,0]
 
 # Import
 STL
-* data ✅
+* data ✓
 
 STEP
-* data ✅
+* data ✓
 
 BREP
-* data ✅
+* data ✓
 
 OBJ
-* data ✅
+* data ✓
