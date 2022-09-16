@@ -38,6 +38,10 @@ Helix
 Pipe
 * profile, path
 
+Evolved?
+
+Loft?
+
 # Operations
 union ✓
 
