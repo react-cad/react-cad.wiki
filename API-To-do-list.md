@@ -52,21 +52,21 @@ difference ✓
 # Transformations
 Rotation
 * axis(name), angle ✓
-* axis, angle
-* quaternion
+* axis, angle ✓
+* quaternion ✓
 
 Translation
 * x, y, z ✓
 
 Scale
 * factor ✓
-* x, y, z
+* x, y, z ✓
 
 Affine
-* matrix
+* matrix ✓
 
 Mirror
-* origin=[0,0,0], normal=[1,0,0]
+* origin=[0,0,0], normal=[1,0,0] ✓
 
 # Import
 STL
