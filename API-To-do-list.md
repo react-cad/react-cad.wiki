@@ -24,21 +24,19 @@ Polyhedron
 
 # Sweeps
 Prism
-* profile, axis(name), height ✓
-* profile, vector
+* profile, vector ✓
 
 Revolution
-* profile, axis(name), angle = 2*PI
-* profile, axis, angle = 2*PI
+* profile, axis, angle = 2*PI ✓
 
 Helix
-* profile, axis(name), pitch, height ✓
-* profile, vector, pitch
+* profile, pitch, height ✓
 
 Pipe
 * profile, path
 
-Evolved?
+Evolved
+* profile, spine
 
 Loft?
 
