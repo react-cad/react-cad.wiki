@@ -33,7 +33,7 @@ Helix
 * profile, pitch, height ✓
 
 Pipe
-* profile, path
+* profile, spine ✓
 
 Evolved
 * profile, spine ✓
